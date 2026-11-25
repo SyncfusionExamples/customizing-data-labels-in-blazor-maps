@@ -6,7 +6,7 @@ This sample demonstrates data-label customization using the Syncfusion [Blazor M
 
 **Examples**: https://blazor.syncfusion.com/demos/maps/data-labels?theme=bootstrap5
 
-**Documentation**: https://blazor.syncfusion.com/documentation/maps/data-labels 
+**Documentation**: https://help.syncfusion.com/chart-sdk/blazor/maps/data-labels
 
 ## Key Features
 
