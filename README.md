@@ -2,11 +2,7 @@
 
 ## Overview
 
-This sample demonstrates data-label customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a hosted Blazor WebAssembly application. The implementation shows how map data labels can be displayed, formatted, and arranged to improve readability when visualizing geographic information. The sample also demonstrates custom label rendering and intelligent label placement techniques that help prevent overlapping labels while maintaining clear presentation of region-specific data.
-
-**Examples**: https://blazor.syncfusion.com/demos/maps/data-labels?theme=bootstrap5
-
-**Documentation**: https://help.syncfusion.com/chart-sdk/blazor/maps/data-labels
+This sample demonstrates data-label customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a Blazor WebAssembly application. The implementation shows how map data labels can be displayed, formatted, and arranged to improve readability when visualizing geographic information. The sample also demonstrates custom label rendering and intelligent label placement techniques that help prevent overlapping labels while maintaining clear presentation of region-specific data.
 
 ## Key Features
 
@@ -17,50 +13,48 @@ This sample demonstrates data-label customization using the Syncfusion [Blazor M
 - Uses map data labels to present shape-specific information directly on the map surface.
 - Demonstrates geographic visualization enhanced through label placement and formatting.
 - Shows label-based data presentation without requiring tooltip interaction.
-- Uses the implementation hosted in `Client/Pages/Index.razor` as the primary sample page.
+- Uses the implementation hosted in `Pages/Home.razor` as the primary sample page.
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the solution file:
+* Checkout this project to a location in your disk.
+* Open the project (`CustomDataLabels.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-   `CustomDataLabels.sln`
+**Visual Studio Code**:
 
-3. Restore NuGet packages.
-4. Set the startup project 
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomDataLabels.csproj` file is located.
+* Restore the project dependencies:
 
-**Visual Studio Code**
+```bash
+dotnet restore
+```
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the directory containing `.csproj` file.
-4. Restore the NuGet packages by running the following command:
-   ```bash
-   dotnet restore
-   ```
-5. Build the application by running the following command:
-   ```bash
-   dotnet build
-   ```
-6. Run the application by executing the following command:
-   ```bash
-   dotnet run
-   ```
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
 - Official documentation: https://help.syncfusion.com/chart-sdk/blazor/maps/data-labels
+- Official demo: https://blazor.syncfusion.com/demos/maps/data-labels?theme=fluent2
 
 ## License
 
